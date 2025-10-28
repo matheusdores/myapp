@@ -1,3 +1,4 @@
+import 'package:consulta_api/notes_screen.dart';
 import 'package:flutter/material.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -25,7 +26,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
         Navigator.pushReplacement(
           context,
-          MaterialPageRoute(builder: (_) => const HomePage()),
+          MaterialPageRoute(builder: (_) => const NotesScreen()),
         );
       } else {
         ScaffoldMessenger.of(context).showSnackBar(
